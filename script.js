@@ -50,16 +50,13 @@ const questions = [
 
 
 
-const questionElement = 
-      document.getElementById("question");
+const questionElement = document.getElementById("question");
 
-const answerButtons =
-      document.querySelectorAll(".answer-btn");
+const answerButtons = document.querySelectorAll(".answer-btn");
 
-      console.log(answerButtons.length);
 
-const scoreElement =
-      document.getElementById("score");
+
+const scoreElement = document.getElementById("score");
 
 const resultMessage = document.getElementById("result-message");    
 
